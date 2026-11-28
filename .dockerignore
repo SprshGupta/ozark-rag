@@ -1,0 +1,47 @@
+# Version control
+.git
+.gitignore
+.github
+
+# Documentation
+*.md
+docs/
+
+# Environment & secrets (never bake into image)
+.env
+.env.*
+!.env.example
+
+# Python artefacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.Python
+
+# Local virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
+
+# Logs & local data
+*.log
+app/db/
+
+# Test artefacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Example scripts (not needed at runtime)
+examples/

@@ -1,0 +1,63 @@
+services:
+
+  redis:
+    image: redis:7-alpine
+    container_name: intellirag-redis
+    restart: unless-stopped
+    # Not exposed to the host — only reachable on the internal network
+    networks:
+      - internal
+    volumes:
+      - redis_data:/data
+    command: redis-server --save 60 1 --loglevel warning
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    security_opt:
+      - no-new-privileges:true
+    read_only: true
+    tmpfs:
+      - /tmp
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: intellirag-api:latest
+    container_name: intellirag-api
+    restart: unless-stopped
+    ports:
+      - "${PORT:-8000}:8000"
+    env_file:
+      - .env
+    environment:
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - SQLite_DB_PATH=/intellirag/app/db/intellirag.db
+      - CHROMA_STORAGE_PATH=/intellirag/app/db/chroma/
+      - PYTHON_PATH=/intellirag
+    volumes:
+      - intellirag_db:/intellirag/app/db
+    networks:
+      - internal
+    depends_on:
+      redis:
+        condition: service_healthy
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/health"]
+      interval: 30s
+      timeout: 10s
+      start_period: 60s
+      retries: 3
+
+networks:
+  internal:
+    driver: bridge
+    internal: true  # no direct internet access for containers; egress via host NAT
+
+volumes:
+  redis_data:
+  intellirag_db:

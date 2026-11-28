@@ -1,0 +1,122 @@
+# Byte-compiled / optimized / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions (if any)
+*.so
+
+# Distribution / packaging directories
+build/
+dist/
+eggs/
+*.egg-info/
+*.egg
+*.whl
+
+# Virtual environments
+venv/
+.env/
+.env.*
+.venv/
+env/
+ENV/
+
+# Python pip / install logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Environment / secrets
+.env
+.env.local
+.env.production
+.env.test
+config/*.env
+
+# Database / local data
+*.sqlite3
+*.db
+db.sqlite
+instance/
+*.log
+logs/
+*.pid
+
+# Test / coverage / cache output
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.cover
+.tox/
+.cache/
+
+# Documentation build dirs
+docs/_build/
+
+# Docker / container files (if using docker)
+docker-compose.override.yml
+docker-compose.override.yaml
+docker-compose.prod.yml
+
+# FastAPI / web-specific
+*.pid
+
+# Optional: notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code workspace settings (if you commit workspace)
+*.code-workspace
+
+# End of .gitignore
+
+
+
+# Chroma / Vector DB files
+app/db/
+
+# Ignore sample data
+samples/
+
+# logs 
+logs/
+samples.zip
+
+# --- Added: keep the env template, ignore keys/credentials ---
+!.env.example
+*.pem
+*.p12
+*.key
+*truststore*
+*credentials*.json
+service-account*.json
+client_secret*.json
+
+# --- Added: tooling / build output ---
+node_modules/
+out/
+outputs/
+
+# --- Added: model weights and large media (pulled/generated at runtime) ---
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+*.h5
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.mp4
+*.mov
+*.avi
