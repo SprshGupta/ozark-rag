@@ -1,5 +1,5 @@
 """
-Teams Bot — IntelliRAG  (services/teams.py)
+Teams Bot — Ozark RAG  (services/teams.py)
 """
 from botbuilder.core import ActivityHandler, TurnContext
 from botbuilder.schema import Activity, ActivityTypes, Attachment
@@ -245,7 +245,7 @@ class TeamsBot(ActivityHandler):
             await self._send_help_message(turn_context)
         elif tl in ("hi", "hello"):
             await turn_context.send_activity(
-                "👋 Hello! I'm RagBot, your IntelliRAG assistant. Type **help** to see what I can do!"
+                "👋 Hello! I'm RagBot, your Ozark RAG assistant. Type **help** to see what I can do!"
             )
         else:
             await self._handle_search(turn_context, text)
@@ -439,6 +439,6 @@ class TeamsBot(ActivityHandler):
 
     async def _send_welcome_message(self, turn_context: TurnContext):
         await turn_context.send_activity(
-            "# 👋 Welcome to RagBot!\n\nI'm your IntelliRAG assistant. "
+            "# 👋 Welcome to RagBot!\n\nI'm your Ozark RAG assistant. "
             "Type **help** to see everything I can do. Let's get started! 🚀"
         )

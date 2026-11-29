@@ -25,7 +25,7 @@ except ImportError:
 
 class CsvExtractor:
     """
-    CSV parsing utility for IntelliRAG.
+    CSV parsing utility for Ozark RAG.
     Handles local CSV files with robust encoding fallback and multiple output formats.
     """
 

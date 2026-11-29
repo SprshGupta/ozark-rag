@@ -9,7 +9,7 @@ from app.utils.storage.storage import Storage
 
 
 class ExcelParser:
-    """Excel (.xls, .xlsx) parsing utility for IntelliRAG"""
+    """Excel (.xls, .xlsx) parsing utility for Ozark RAG"""
 
     @staticmethod
     async def _read_excel(

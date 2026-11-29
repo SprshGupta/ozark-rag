@@ -1,7 +1,7 @@
 Cost Calculator Service
 =======================
 
-This service is responsible for **cost accounting** across IntelliRAG’s ingestion and search pipelines.
+This service is responsible for **cost accounting** across Ozark RAG’s ingestion and search pipelines.
 
 ### Responsibilities
 

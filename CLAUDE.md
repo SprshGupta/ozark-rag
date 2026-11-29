@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-IntelliRAG is a multi-tenant, multi-agent Retrieval-Augmented Generation (RAG) platform built with FastAPI. It provides pluggable ingestion pipelines, vector store integrations, and LLM-based answer generation with cost/latency observability.
+Ozark RAG is a multi-tenant, multi-agent Retrieval-Augmented Generation (RAG) platform built with FastAPI. It provides pluggable ingestion pipelines, vector store integrations, and LLM-based answer generation with cost/latency observability.
 
 ## Development Commands
 

@@ -36,7 +36,7 @@ except ImportError:
 
 class AudioExtractor:
     """
-    Audio file (.mp3, .wav, .m4a, .flac, etc.) extraction utility for IntelliRAG.
+    Audio file (.mp3, .wav, .m4a, .flac, etc.) extraction utility for Ozark RAG.
     Converts speech-to-text using OpenAI Whisper API or local Whisper model.
     """
 

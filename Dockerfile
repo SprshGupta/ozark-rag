@@ -69,9 +69,9 @@ RUN if [ -n "$PRELOAD_EMBED_MODEL" ]; then \
 # ─────────────────────────────────────────────────────────────────────────────
 FROM python:3.12-slim AS runtime
 
-LABEL org.opencontainers.image.title="IntelliRAG" \
+LABEL org.opencontainers.image.title="Ozark RAG" \
       org.opencontainers.image.description="Multi-tenant RAG platform" \
-      org.opencontainers.image.source="https://github.com/whilter-ai/intellirag"
+      org.opencontainers.image.source="https://github.com/SprshGupta/ozark-rag"
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \

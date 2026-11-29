@@ -1,7 +1,7 @@
 Latency Calculator Service
 ==========================
 
-This service is responsible for **latency measurement** across IntelliRAG’s ingestion and search pipelines.
+This service is responsible for **latency measurement** across Ozark RAG’s ingestion and search pipelines.
 
 ### Responsibilities
 

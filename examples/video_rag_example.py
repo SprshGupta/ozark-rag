@@ -2,7 +2,7 @@
 Example: Video RAG Implementation Test
 ======================================
 
-This script demonstrates how to use the Video RAG system in IntelliRAG.
+This script demonstrates how to use the Video RAG system in Ozark RAG.
 Run this to test video transcription and ingestion.
 """
 

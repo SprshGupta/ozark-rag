@@ -37,7 +37,7 @@ except ImportError:
 
 class VideoExtractor:
     """
-    Video file (.mp4, .avi, .mov, .mkv, .flv, etc.) extraction utility for IntelliRAG.
+    Video file (.mp4, .avi, .mov, .mkv, .flv, etc.) extraction utility for Ozark RAG.
     Extracts audio from video and converts speech-to-text using OpenAI Whisper API or local Whisper model.
     """
 

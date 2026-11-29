@@ -1,5 +1,5 @@
 """
-Initialization classes for IntelliRAG services.
+Initialization classes for Ozark RAG services.
 Handles setup of ingestion and search pipeline dependencies.
 """
 

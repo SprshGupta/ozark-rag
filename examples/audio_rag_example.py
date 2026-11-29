@@ -2,7 +2,7 @@
 Example: Audio RAG Implementation Test
 ======================================
 
-This script demonstrates how to use the Audio RAG system in IntelliRAG.
+This script demonstrates how to use the Audio RAG system in Ozark RAG.
 Run this to test audio transcription and ingestion.
 """
 

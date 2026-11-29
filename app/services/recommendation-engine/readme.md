@@ -1,7 +1,7 @@
 Recommendation Engine Service
 =============================
 
-This service acts as the **orchestration and policy brain** for IntelliRAG. It is responsible for **choosing and recommending the right configuration** for the ingestion and search pipelines for a given tenant/agent.
+This service acts as the **orchestration and policy brain** for Ozark RAG. It is responsible for **choosing and recommending the right configuration** for the ingestion and search pipelines for a given tenant/agent.
 
 ### Core Responsibilities
 
@@ -24,7 +24,7 @@ For a `(tenant_id, agent_id)` pair, this service decides:
   - Select `llm_name` for generation
   - Optionally choose system prompts/templates per agent/domain
 
-### How It Fits Into IntelliRAG
+### How It Fits Into Ozark RAG
 
 - Reads from and writes to:
   - **Tenant Schema** — global tenant‑level defaults.
@@ -33,4 +33,4 @@ For a `(tenant_id, agent_id)` pair, this service decides:
   - Ingestion services (`upload`, `data-extraction`, `chunking`, `embedding`, `vector-store`)
   - Search services (`query-normalizer`, `retriever`, `re-rank`, `response-generator`, `post-processer`)
 
-This allows IntelliRAG to have a single place that determines *how* data should be processed and searched for each tenant and agent, while the other services focus on *executing* those decisions.
+This allows Ozark RAG to have a single place that determines *how* data should be processed and searched for each tenant and agent, while the other services focus on *executing* those decisions.

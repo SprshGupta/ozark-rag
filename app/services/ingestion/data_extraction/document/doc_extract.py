@@ -27,7 +27,7 @@ except ImportError:
 
 class DocExtractor:
     """
-    Word document (.doc, .docx) file extraction utility for IntelliRAG.
+    Word document (.doc, .docx) file extraction utility for Ozark RAG.
     Extracts text content from paragraphs, tables, headers, footers, and shapes.
     Supports both old .doc (binary) and modern .docx (XML) formats.
     """

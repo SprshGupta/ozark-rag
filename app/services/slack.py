@@ -1,5 +1,5 @@
 """
-Slack Bot — IntelliRAG
+Slack Bot — Ozark RAG
 
 Handles:
  • app_mention + DM messages → RAG search Q&A with sources
@@ -429,7 +429,7 @@ class SlackBot:
         text_lower = text.lower()
         if text_lower in ("hi", "hello", "hii"):
             await self._say(channel, thread_ts,
-                "👋 Hello! I'm RagBot, your IntelliRAG assistant. Type *help* to see what I can do!")
+                "👋 Hello! I'm RagBot, your Ozark RAG assistant. Type *help* to see what I can do!")
         elif text_lower == "help":
             await self._send_help(channel, thread_ts)
         elif text:

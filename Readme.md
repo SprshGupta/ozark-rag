@@ -1,4 +1,4 @@
-# IntelliRAG
+# Ozark RAG
 
 **A multi-tenant, multi-agent Retrieval-Augmented Generation (RAG) API: ingest documents, web pages and media into per-agent vector collections, then answer questions over them with an LLM.**
 
@@ -29,7 +29,7 @@
 
 ## Overview
 
-IntelliRAG is a backend service for building "chat with your documents" agents. It is aimed at teams that need to host several knowledge-base assistants for several organisations (tenants) from one deployment.
+Ozark RAG is a backend service for building "chat with your documents" agents. It is aimed at teams that need to host several knowledge-base assistants for several organisations (tenants) from one deployment.
 
 The data model is a hierarchy:
 
@@ -204,7 +204,7 @@ Folder-level design notes live in `readme.md` files under `app/services/` (inges
 |---|---|---|
 | ▶ `app/main.py` | FastAPI application and startup lifecycle | `cd app && uvicorn main:app --port 8000 --reload` (dev) or `cd app && python main.py` |
 | ▶ `docker-compose.yml` | Runs Redis + the API container | `docker compose up -d --build` from the repo root |
-| ▶ `Dockerfile` | Production image (gunicorn + UvicornWorker on :8000) | `docker build -t intellirag-api .` |
+| ▶ `Dockerfile` | Production image (gunicorn + UvicornWorker on :8000) | `docker build -t ozark-rag-api .` |
 | `app/utils/tasks/celery.py` | Celery app; worker is started automatically in a thread by `main.py` | No separate command needed; Redis must be reachable at `CELERY_BROKER_URL` |
 | `app/utils/tasks/ingestion_task.py` | The ingestion Celery task | Triggered by `POST /api/data/ingest` |
 | `app/config/config.py` | Central configuration from environment variables | Edit `.env`, not this file, for normal changes |
@@ -296,7 +296,7 @@ cp .env.example .env
 No weights are stored in the repo. OpenAI is the default for both LLM and embeddings. To use local BGE embeddings in Docker, bake the model into the image at build time:
 
 ```bash
-docker build --build-arg PRELOAD_EMBED_MODEL=BAAI/bge-large-en-v1.5 -t intellirag-api .
+docker build --build-arg PRELOAD_EMBED_MODEL=BAAI/bge-large-en-v1.5 -t ozark-rag-api .
 ```
 
 ---
@@ -331,8 +331,8 @@ Compose overrides `CELERY_BROKER_URL`, `SQLite_DB_PATH`, `CHROMA_STORAGE_PATH` a
 ### Docker only
 
 ```bash
-docker build -t intellirag-api .
-docker run --env-file .env -p 8000:8000 -e WEB_CONCURRENCY=2 intellirag-api
+docker build -t ozark-rag-api .
+docker run --env-file .env -p 8000:8000 -e WEB_CONCURRENCY=2 ozark-rag-api
 ```
 
 ### Tests / lint

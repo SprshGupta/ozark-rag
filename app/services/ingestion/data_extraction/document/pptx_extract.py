@@ -26,7 +26,7 @@ except ImportError:
 
 class PowerPointExtractor:
     """
-    PowerPoint (.ppt, .pptx) file extraction utility for IntelliRAG.
+    PowerPoint (.ppt, .pptx) file extraction utility for Ozark RAG.
     Extracts text content from slides, notes, and speaker notes.
     """
 

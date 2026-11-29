@@ -74,7 +74,7 @@ async def lifespan(app: FastAPI):
         logger.error(f"Error stopping Celery worker: {e}")
 
 app = FastAPI(
-    title="IntelliRAG API",
+    title="Ozark RAG API",
     description="A modular, production-grade Retrieval-Augmented Generation (RAG) platform",
     version="1.0.0",
     lifespan=lifespan,
@@ -112,7 +112,7 @@ app.include_router(metrics.router, prefix=API_PREFIX, dependencies=protected_dep
 # SECURITY: /api-keys routes disabled. `GET /api-keys/list?tenant_id=` returned plaintext
 # provider keys for any caller-supplied tenant_id (no ownership check), and /create let anyone
 # add/overwrite keys. Re-enable only after adding a proper ownership check and removing the
-# api_key value from the response. See IntelliRAG Improvement Plan, Problem 3.
+# api_key value from the response. See Ozark RAG Improvement Plan, Problem 3.
 # app.include_router(credentials.router, prefix=API_PREFIX, dependencies=protected_dependencies)
 app.include_router(feedback.router, prefix=API_PREFIX, dependencies=protected_dependencies)
 # SECURITY: raw SQLite database download disabled (token-only, no role check — any registered
@@ -138,5 +138,5 @@ _mcp_app.add_middleware(
 app.mount("/mcp", _mcp_app)
 
 if __name__ == "__main__":
-    logger.info(f"Starting the intellirag application on: 0.0.0.0:{PORT}")
+    logger.info(f"Starting the Ozark RAG application on: 0.0.0.0:{PORT}")
     uvicorn.run("main:app", host="0.0.0.0", port=PORT)

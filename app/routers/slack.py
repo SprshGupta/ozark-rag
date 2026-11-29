@@ -1,5 +1,5 @@
 """
-Slack Bot router — IntelliRAG
+Slack Bot router — Ozark RAG
 
 Endpoints (no JWT auth):
   POST /slack/events  — Slack Events API webhook

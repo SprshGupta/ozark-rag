@@ -1,7 +1,7 @@
 Search Services
 ===============
 
-The `search` package implements the **search and answer‑generation pipeline** for IntelliRAG. It covers query normalization, retrieval, reranking, LLM answer generation, and post‑processing.
+The `search` package implements the **search and answer‑generation pipeline** for Ozark RAG. It covers query normalization, retrieval, reranking, LLM answer generation, and post‑processing.
 
 ### High‑Level Flow
 

@@ -1,7 +1,7 @@
 Ingestion Services
 ==================
 
-The `inegestion` package implements the **data ingestion pipeline** for IntelliRAG. It orchestrates document upload, extraction, preprocessing, chunking, embedding, and vector store operations that ultimately populate collections for search.
+The `inegestion` package implements the **data ingestion pipeline** for Ozark RAG. It orchestrates document upload, extraction, preprocessing, chunking, embedding, and vector store operations that ultimately populate collections for search.
 
 ### High‑Level Flow
 

@@ -1,7 +1,7 @@
 Agent Service
 =============
 
-The `agent` service manages **agent configuration and metadata** for IntelliRAG. It owns the Agent schema, validates configs, and exposes CRUD plus helper endpoints so search and ingestion pipelines can pull the right settings for a `(tenant_id, agent_id)` pair.
+The `agent` service manages **agent configuration and metadata** for Ozark RAG. It owns the Agent schema, validates configs, and exposes CRUD plus helper endpoints so search and ingestion pipelines can pull the right settings for a `(tenant_id, agent_id)` pair.
 
 ### What It Manages
 

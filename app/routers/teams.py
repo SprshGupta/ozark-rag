@@ -1,5 +1,5 @@
 """
-Teams Bot router — IntelliRAG
+Teams Bot router — Ozark RAG
 
 All Teams-related endpoints live here (no JWT auth on any of these):
   POST /api/messages               — Microsoft Bot Framework webhook

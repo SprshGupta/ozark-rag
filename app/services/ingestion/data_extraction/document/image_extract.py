@@ -42,7 +42,7 @@ except ImportError:
 
 class ImageExtractor:
     """
-    Image file (.png, .jpg, .gif, .bmp, .tif, .svg) extraction utility for IntelliRAG.
+    Image file (.png, .jpg, .gif, .bmp, .tif, .svg) extraction utility for Ozark RAG.
     Extracts text using OCR (pytesseract) and generates descriptions using OpenAI Vision API.
     """
 

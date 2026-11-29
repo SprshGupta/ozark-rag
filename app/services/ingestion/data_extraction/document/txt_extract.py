@@ -20,7 +20,7 @@ except ImportError:
 
 class TxtExtractor:
     """
-    Text file (.txt) extraction utility for IntelliRAG.
+    Text file (.txt) extraction utility for Ozark RAG.
     Handles local and remote .txt files with encoding detection and fallback chains.
     """
 
